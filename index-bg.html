@@ -93,8 +93,14 @@
   </div>
 
   <script>
- 
-   async function shareRestaurant() {
+ const restaurantUrl =
+      "https://maps.app.goo.gl/B3fL4zZrSiUKcPQG9";
+
+    function viewRestaurant() {
+      window.open(restaurantUrl, "_blank");
+    }
+
+    async function shareRestaurant() {
   const shareData = {
     title: "Виж този ресторант!",
     text: "Мисля си, че може да ти хареса.",
